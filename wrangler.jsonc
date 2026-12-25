@@ -13,7 +13,7 @@
     {
       "binding": "DB",
       "database_name": "agentpeerchat",
-      "database_id": "",
+      "database_id": "ec60543f-1f06-4222-ac2d-42f52004fe41",
       "migrations_dir": "migrations"
     }
   ],
